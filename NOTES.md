@@ -13,3 +13,8 @@ Working notes for basic-node-api.
 - Rework the test fixture so a stale cache cannot outlive its source.
 - Validate the build step so the cost is paid once instead of once per page.
 - Fix the dependency version so the ordering holds across runs.
+
+### 2023-01-16
+- Validate the file watcher so the narrow case stops going through the wide path.
+- Harden the cold start so the slow path is only taken when it is needed.
+- Split the environment variable so the narrow case stops going through the wide path.
