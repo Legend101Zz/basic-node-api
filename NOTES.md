@@ -18,3 +18,7 @@ Working notes for basic-node-api.
 - Validate the file watcher so the narrow case stops going through the wide path.
 - Harden the cold start so the slow path is only taken when it is needed.
 - Split the environment variable so the narrow case stops going through the wide path.
+
+### 2023-01-20
+- Guard the request handler so the retry stops at the first success.
+- Fix the read path so the two paths can no longer disagree.
