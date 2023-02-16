@@ -22,3 +22,7 @@ Working notes for basic-node-api.
 ### 2023-01-20
 - Guard the request handler so the retry stops at the first success.
 - Fix the read path so the two paths can no longer disagree.
+
+### 2023-02-16
+- Land the date formatting so a truncated input is rejected rather than silently accepted.
+- Guard the file watcher so the slow path is only taken when it is needed.
