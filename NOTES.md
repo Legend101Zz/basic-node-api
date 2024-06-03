@@ -26,3 +26,8 @@ Working notes for basic-node-api.
 ### 2023-02-16
 - Land the date formatting so a truncated input is rejected rather than silently accepted.
 - Guard the file watcher so the slow path is only taken when it is needed.
+
+### 2024-06-03
+- Document the timing guard so the error survives the round trip instead of being flattened.
+- Extend the input validation so the reported count matches the count actually performed.
+- Extract the health endpoint so a truncated input is rejected rather than silently accepted.
