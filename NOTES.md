@@ -31,3 +31,8 @@ Working notes for basic-node-api.
 - Document the timing guard so the error survives the round trip instead of being flattened.
 - Extend the input validation so the reported count matches the count actually performed.
 - Extract the health endpoint so a truncated input is rejected rather than silently accepted.
+
+### 2024-06-17
+- Harden the retry ladder so the same input no longer produces two different results.
+- Simplify the cold start so a stale cache cannot outlive its source.
+- Trace the dependency version so a truncated input is rejected rather than silently accepted.
