@@ -36,3 +36,8 @@ Working notes for basic-node-api.
 - Harden the retry ladder so the same input no longer produces two different results.
 - Simplify the cold start so a stale cache cannot outlive its source.
 - Trace the dependency version so a truncated input is rejected rather than silently accepted.
+
+### 2024-09-01
+- Unify the cold start so the slow path is only taken when it is needed.
+- Land the request handler so the same input no longer produces two different results.
+- Rewrite the retry ladder so the reported count matches the count actually performed.
