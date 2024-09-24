@@ -41,3 +41,7 @@ Working notes for basic-node-api.
 - Unify the cold start so the slow path is only taken when it is needed.
 - Land the request handler so the same input no longer produces two different results.
 - Rewrite the retry ladder so the reported count matches the count actually performed.
+
+### 2024-09-24
+- Instrument the health endpoint so a truncated input is rejected rather than silently accepted.
+- Pin the retry ladder so the cost is paid once instead of once per page.
