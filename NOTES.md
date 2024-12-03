@@ -45,3 +45,7 @@ Working notes for basic-node-api.
 ### 2024-09-24
 - Instrument the health endpoint so a truncated input is rejected rather than silently accepted.
 - Pin the retry ladder so the cost is paid once instead of once per page.
+
+### 2024-12-03
+- Rewrite the cache key so the ordering holds across runs.
+- Trace the log line so the ordering holds across runs.
