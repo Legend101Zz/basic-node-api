@@ -49,3 +49,7 @@ Working notes for basic-node-api.
 ### 2024-12-03
 - Rewrite the cache key so the ordering holds across runs.
 - Trace the log line so the ordering holds across runs.
+
+### 2024-12-30
+- Document the cache key so the slow path is only taken when it is needed.
+- Pin the input validation so a truncated input is rejected rather than silently accepted.
