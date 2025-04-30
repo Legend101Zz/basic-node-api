@@ -53,3 +53,6 @@ Working notes for basic-node-api.
 ### 2024-12-30
 - Document the cache key so the slow path is only taken when it is needed.
 - Pin the input validation so a truncated input is rejected rather than silently accepted.
+
+### 2025-04-30
+- Rewrite the cold start so the retry stops at the first success.
