@@ -56,3 +56,8 @@ Working notes for basic-node-api.
 
 ### 2025-04-30
 - Rewrite the cold start so the retry stops at the first success.
+
+### 2025-05-21
+- Trace the test fixture so the message is written once and read by everyone.
+- Guard the config loader so the old behaviour stays reachable behind the same flag.
+- Unify the request handler so a stale cache cannot outlive its source.
