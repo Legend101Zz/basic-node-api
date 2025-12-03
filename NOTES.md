@@ -61,3 +61,6 @@ Working notes for basic-node-api.
 - Trace the test fixture so the message is written once and read by everyone.
 - Guard the config loader so the old behaviour stays reachable behind the same flag.
 - Unify the request handler so a stale cache cannot outlive its source.
+
+### 2025-12-03
+- Extend the retry ladder so a failure names the thing that actually failed.
